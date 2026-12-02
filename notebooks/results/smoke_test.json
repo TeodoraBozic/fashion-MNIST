@@ -1,0 +1,52 @@
+{
+    "history": {
+        "train_losses": [
+            0.49308630387871355,
+            0.3598697303533554
+        ],
+        "val_losses": [
+            0.39878239075342814,
+            0.33377416946490607
+        ],
+        "train_accuracies": [
+            0.8209074074074074,
+            0.8657962962962963
+        ],
+        "val_accuracies": [
+            0.854,
+            0.8795
+        ]
+    },
+    "best_val_loss": 0.33377416946490607,
+    "best_val_accuracy": 0.8795,
+    "best_epoch": 2,
+    "epochs_completed": 2,
+    "training_time": 46.31802260002587,
+    "stopped_early": false,
+    "checkpoint_path": "checkpoints\\smoke_test.pt",
+    "experiment_name": "smoke_test",
+    "config": {
+        "name": "smoke_test",
+        "model": {
+            "input_layer": 784,
+            "hidden_layers": [
+                256,
+                128,
+                64
+            ],
+            "output_layer": 10,
+            "dropout": 0.0
+        },
+        "optimizer": {
+            "lr": 0.001,
+            "weight_decay": 0.0
+        },
+        "training": {
+            "batch_size": 64,
+            "epochs": 2,
+            "patience": 5
+        },
+        "seed": 42
+    },
+    "num_parameters": 242762
+}
